@@ -1,0 +1,31 @@
+{
+  "name": "dsh-prompt-manager",
+  "version": "1.4.2",
+  "private": true,
+  "type": "module",
+  "description": "DSH prompt library: two-column manager (categories left, prompts right) with a chip in the input toolbar; activating a prompt injects it into the system prompt for subsequent messages.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "prompt"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CyberHunter775/dsh-prompt-manager.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
